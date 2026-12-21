@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lab Document — Kavya Bathla Portfolio &amp; Hybrid AI Platform</title>
+<style>
+  :root{--ink:#0f172a;--muted:#475569;--line:#cbd5e1;--accent:#0f766e;--accent-bg:#f0fdfa;--panel:#f8fafc}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,sans-serif;color:var(--ink);background:#eef2f6;line-height:1.65;padding:32px 16px}
+  .page{max-width:920px;margin:0 auto;background:#fff;padding:48px 52px;border-radius:10px;box-shadow:0 12px 36px rgba(15,23,42,.08);border:1px solid #e2e8f0}
+  .topbar{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid var(--accent);padding-bottom:18px;margin-bottom:28px;gap:16px;flex-wrap:wrap}
+  .eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}
+  h1{font-size:26px;letter-spacing:-.5px;margin-top:4px;color:var(--ink)}
+  .print-btn{background:var(--accent);color:#fff;border:none;padding:9px 16px;border-radius:6px;font-size:12px;font-weight:600;cursor:pointer}
+  .print-btn:hover{background:#0d9488}
+  .meta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin-bottom:30px;font-size:13px}
+  .meta-grid strong{display:block;font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  h2{font-size:18px;color:var(--ink);margin:30px 0 12px;padding-bottom:6px;border-bottom:1.5px solid #e2e8f0;display:flex;align-items:center;gap:10px}
+  h2 span{background:var(--accent);color:#fff;font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;letter-spacing:.5px}
+  h3{font-size:14px;color:var(--accent);margin:18px 0 8px}
+  p{font-size:13.5px;color:#1e293b;margin-bottom:10px}
+  ul,ol{margin:6px 0 12px 22px;font-size:13.5px;color:#1e293b}
+  li{margin-bottom:5px}
+  code{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:12px;background:#f1f5f9;padding:1px 5px;border-radius:4px;color:#0f172a}
+  table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:12.5px}
+  th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+  th{background:var(--accent-bg);color:#115e59;font-weight:700;font-size:11.5px;text-transform:uppercase;letter-spacing:.4px}
+  tr:nth-child(even) td{background:#fafcfe}
+  .diagram-box{border:1px solid var(--line);border-radius:8px;background:#fafcfe;padding:14px;margin:12px 0 20px;overflow-x:auto}
+  .diagram-cap{font-size:11.5px;color:var(--muted);text-align:center;margin-top:8px;font-weight:600}
+  .callout{background:var(--accent-bg);border-left:4px solid var(--accent);padding:12px 15px;border-radius:0 6px 6px 0;font-size:13px;margin:14px 0}
+  pre{background:#0f172a;color:#e2e8f0;padding:14px 16px;border-radius:6px;overflow-x:auto;font-size:12px;line-height:1.5;margin:10px 0 16px}
+  footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  @media print{
+    body{background:#fff;padding:0}
+    .page{box-shadow:none;border:none;padding:16px 24px;max-width:100%}
+    .print-btn{display:none}
+    h2{break-after:avoid}
+    .diagram-box,table,.callout{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topbar">
+    <div>
+      <div class="eyebrow">Project Lab Document · Software Engineering Submission</div>
+      <h1>Kavya Bathla — Interactive Portfolio &amp; Hybrid AI Platform</h1>
+    </div>
+    <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <div class="meta-grid">
+    <div><strong>Submitted By</strong>Kavya Bathla</div>
+    <div><strong>Program / Institution</strong>MCA (2026–Present), CHRIST University NCR</div>
+    <div><strong>Prior Degree</strong>BCA (Cloud &amp; Cybersecurity), PIET</div>
+    <div><strong>Contact</strong>Kavyabathla666@gmail.com · +91 9518080725</div>
+    <div><strong>GitHub Repository</strong>github.com/bathlakavya</div>
+    <div><strong>Deployment Target</strong>Static HTML / Render Web Service</div>
+  </div>
+
+  <h2><span>01</span> Introduction</h2>
+  <p>This lab document describes the architecture, data management, security posture, and deployment lifecycle of an <strong>interactive, single-file developer portfolio and live project sandbox</strong> designed around a distinctive <strong>Cryptographic Block-Grid</strong> visual identity.</p>
+  <p>Beyond presenting academic background, skills, and leadership at PIET CodeConnect, the application lets reviewers <strong>experience seven working mini-applications directly inside the browser</strong> while hovering over each project reveals a custom dark-mode UI preview screenshot:</p>
+  <ul>
+    <li><strong>VeriSetu (MedChain):</strong> Blockchain-inspired healthcare record &amp; patient consent vault with SHA-256 tamper-evident audit logging.</li>
+    <li><strong>Stock Market Simulation:</strong> Paper trading terminal with live canvas price trends, watchlist, buy/sell execution, and real-time P&amp;L.</li>
+    <li><strong>KavyaCoin (ChainX Protocol):</strong> Proof-of-Stake cryptocurrency simulator with staking controls, validator selection, and chained block minting.</li>
+    <li><strong>Finance Manager:</strong> Personal income/expense tracker with cashflow KPIs, category distribution charts, and persistent storage.</li>
+    <li><strong>TimeQuest:</strong> Gamified Pomodoro &amp; RPG quest tracker with XP leveling, completion badges, and daily streaks.</li>
+    <li><strong>Hospital Appointment &amp; Symptom Assistant:</strong> Non-diagnostic triage workflow &amp; doctor slot booking demo (Cognizance, IIT Roorkee hackathon concept).</li>
+    <li><strong>Distributed Event Telemetry Pipeline:</strong> Interactive API &amp; microservices latency simulator (FastAPI → Redis → PostgreSQL → LangChain AI).</li>
+  </ul>
+  <p>It also embeds a <strong>Hybrid AI Agent (<code>kavya_agent</code>)</strong> that runs instantaneously client-side with zero API keys and upgrades automatically to a live Gemini/OpenAI LLM when hosted on Render using the included FastAPI server (<code>server.py</code>), plus a <strong><code>Ctrl/Cmd + K</code> Command Palette</strong> and <strong>offline-ready résumé download</strong>.</p>
+
+  <h2><span>02</span> Tech Stack Information</h2>
+  <table>
+    <thead><tr><th>Layer</th><th>Technologies</th><th>Role in System</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Frontend Markup &amp; Styling</strong></td><td>HTML5, CSS3 (Custom Properties, Grid, Flexbox, Animations)</td><td>Responsive, zero-build single-file architecture</td></tr>
+      <tr><td><strong>Application Logic</strong></td><td>Vanilla JavaScript (ES2022)</td><td>Routing, hover previews, 7 mini-apps, command palette, local AI engine</td></tr>
+      <tr><td><strong>Graphics &amp; Identity</strong></td><td>HTML5 2D Canvas API, SVG, CSS 3D Transforms, IntersectionObserver</td><td>Signature Block-Grid packet canvas, live stock charts, smooth scroll reveals</td></tr>
+      <tr><td><strong>Client Storage</strong></td><td>Web Storage API (<code>localStorage</code>)</td><td>Persistent CRUD state across sessions for demos &amp; preferences</td></tr>
+      <tr><td><strong>Cryptography</strong></td><td>Web Crypto API (<code>SHA-256</code>) + deterministic fallback</td><td>Real hashing for VeriSetu audit records and KavyaCoin blocks</td></tr>
+      <tr><td><strong>Optional Backend</strong></td><td>Python 3.11+, FastAPI <code>0.115.6</code>, Uvicorn <code>0.32.1</code>, Pydantic <code>2.10.3</code>, HTTPX <code>0.28.1</code></td><td>Serves portfolio, résumé, health endpoint, and <code>/api/chat</code> LLM proxy</td></tr>
+      <tr><td><strong>AI Layer</strong></td><td>Google Gemini (<code>gemini-2.5-flash</code>) / OpenAI (<code>gpt-4o-mini</code>) + Rule-Based Engine</td><td>Seamless hybrid chatbot with automatic zero-error fallback</td></tr>
+      <tr><td><strong>Hosting / DevOps</strong></td><td>Render Blueprint (<code>render.yaml</code>), Render Static Site, GitHub Pages</td><td>Static or containerized Python web service deployment</td></tr>
+    </tbody>
+  </table>
+
+  <h2><span>03</span> Database Operation</h2>
+  <p>The platform uses a <strong>hybrid data architecture</strong>: zero-config browser persistence via <code>localStorage</code> for standalone HTML execution, mapped cleanly to a normalized PostgreSQL schema for full-stack expansion.</p>
+
+  <h3>3.1 Client-Side CRUD Data Stores (<code>localStorage</code>)</h3>
+  <table>
+    <thead><tr><th>Key</th><th>JSON Schema</th><th>Supported Operations</th></tr></thead>
+    <tbody>
+      <tr><td><code>kb_finance_v1</code></td><td><code>{ transactions: [{ id, type, category, amount, note, date }] }</code></td><td><strong>Create</strong> income/expense, <strong>Read</strong> KPI totals &amp; category bars, <strong>Delete</strong> row, <strong>Reset</strong> defaults</td></tr>
+      <tr><td><code>kb_timequest_v1</code></td><td><code>{ xp, level, streak, completedCount, quests: [{ id, title, xp, done }] }</code></td><td><strong>Create</strong> quest, <strong>Update</strong> timer/XP/streak, <strong>Toggle</strong> done, <strong>Delete</strong> quest</td></tr>
+      <tr><td><code>kb_verisetu_v1</code></td><td><code>{ grants: [{ id, provider, role, scope, active }], ledger: [{ block, hash, prevHash, event, actor, ts }] }</code></td><td><strong>Create</strong> encrypted hash record, <strong>Update</strong> grant/revoke consent (appends audit block)</td></tr>
+      <tr><td><code>kb_kavyacoin_v1</code></td><td><code>{ balance, staked, validator, chain: [{ index, prevHash, hash, tx, validator, reward, ts }] }</code></td><td><strong>Update</strong> stake, <strong>Create</strong> PoS-selected block chained via <code>prevHash</code></td></tr>
+      <tr><td><code>kb_portfolio_prefs_v1</code></td><td><code>{ reducedMotion: boolean }</code></td><td><strong>Read / Update</strong> accessibility motion preference</td></tr>
+    </tbody>
+  </table>
+
+  <h3>3.2 Relational Migration Schema (PostgreSQL / SQLAlchemy)</h3>
+  <p>For multi-user production deployments with FastAPI + PostgreSQL, the above stores map directly to normalized tables with foreign keys and integrity constraints:</p>
+  <ul>
+    <li><code>users(id UUID PK, email UNIQUE, password_hash, role, created_at)</code></li>
+    <li><code>consent_grants(id UUID PK, patient_id FK, provider_id FK, scope, is_active, updated_at)</code></li>
+    <li><code>audit_blocks(block_index BIGSERIAL PK, prev_hash CHAR(64), record_hash CHAR(64), event_type, actor, created_at)</code></li>
+    <li><code>transactions(id UUID PK, user_id FK, tx_type, category, amount NUMERIC(12,2), note, tx_date)</code></li>
+    <li><code>quests(id UUID PK, user_id FK, title, xp_reward INT, status, completed_at)</code></li>
+    <li><code>chat_logs(id BIGSERIAL PK, session_id, role, content, mode, created_at)</code></li>
+  </ul>
+
+  <h2><span>04</span> DFD Diagrams (Data Flow Diagrams)</h2>
+
+  <h3>4.1 Level 0 — Context Diagram</h3>
+  <div class="diagram-box">
+    <svg viewBox="0 0 820 220" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,sans-serif">
+      <defs>
+        <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 0 L 10 5 L 0 10 z" fill="#0f766e"/>
+        </marker>
+      </defs>
+      <!-- External Entity: User -->
+      <rect x="20" y="75" width="150" height="70" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+      <text x="95" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Visitor / Recruiter</text>
+      <text x="95" y="124" text-anchor="middle" font-size="11" fill="#475569">External Entity</text>
+
+      <!-- Process 0.0 -->
+      <circle cx="410" cy="110" r="78" fill="#0f766e" stroke="#115e59" stroke-width="2"/>
+      <text x="410" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#99f6e4">PROCESS 0.0</text>
+      <text x="410" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Kavya Portfolio</text>
+      <text x="410" y="131" text-anchor="middle" font-size="11" fill="#ccfbf1">&amp; Hybrid AI System</text>
+
+      <!-- External / Store: LLM API -->
+      <rect x="640" y="25" width="160" height="62" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
+      <text x="720" y="52" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">Gemini / OpenAI API</text>
+      <text x="720" y="70" text-anchor="middle" font-size="10.5" fill="#475569">Optional External LLM</text>
+
+      <!-- Data Store: localStorage -->
+      <line x1="640" y1="135" x2="800" y2="135" stroke="#0f766e" stroke-width="2"/>
+      <line x1="640" y1="185" x2="800" y2="185" stroke="#0f766e" stroke-width="2"/>
+      <rect x="640" y="136" width="160" height="48" fill="#f0fdfa"/>
+      <text x="720" y="157" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Browser localStorage</text>
+      <text x="720" y="173" text-anchor="middle" font-size="10.5" fill="#475569">D1: Demo JSON State</text>
+
+      <!-- Flows -->
+      <line x1="170" y1="96" x2="328" y2="96" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arr)"/>
+      <text x="249" y="88" text-anchor="middle" font-size="10" fill="#0f172a">Clicks, Chat, Mini-App Input</text>
+
+      <line x1="328" y1="126" x2="170" y2="126" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arr)"/>
+      <text x="249" y="142" text-anchor="middle" font-size="10" fill="#0f172a">UI, Previews, Replies, Résumé</text>
+
+      <line x1="483" y1="82" x2="636" y2="56" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arr)" marker-start="url(#arr)"/>
+      <text x="562" y="54" text-anchor="middle" font-size="10" fill="#0f172a">POST /api/chat</text>
+
+      <line x1="485" y1="138" x2="636" y2="160" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arr)" marker-start="url(#arr)"/>
+      <text x="562" y="168" text-anchor="middle" font-size="10" fill="#0f172a">CRUD State</text>
+    </svg>
+    <div class="diagram-cap">Figure 1: Level 0 Context DFD — External Entities, System Boundary, and Storage</div>
+  </div>
+
+  <h3>4.2 Level 1 — System Data Flow Diagram</h3>
+  <div class="diagram-box">
+    <svg viewBox="0 0 860 360" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,sans-serif">
+      <defs>
+        <marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+          <path d="M 0 0 L 10 5 L 0 10 z" fill="#0f766e"/>
+        </marker>
+      </defs>
+      <!-- User -->
+      <rect x="16" y="145" width="110" height="72" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+      <text x="71" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">User</text>
+      <text x="71" y="194" text-anchor="middle" font-size="10" fill="#475569">Browser Client</text>
+
+      <!-- Processes -->
+      <rect x="195" y="22" width="180" height="58" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+      <text x="285" y="45" text-anchor="middle" font-size="10" font-weight="700" fill="#0f766e">1.0</text>
+      <text x="285" y="63" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">UI Shell &amp; Command Palette</text>
+
+      <rect x="195" y="108" width="180" height="62" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+      <text x="285" y="131" text-anchor="middle" font-size="10" font-weight="700" fill="#0f766e">2.0</text>
+      <text x="285" y="149" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">Project Preview &amp; Sandboxes</text>
+
+      <rect x="195" y="198" width="180" height="62" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+      <text x="285" y="221" text-anchor="middle" font-size="10" font-weight="700" fill="#0f766e">4.0</text>
+      <text x="285" y="239" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">Hybrid Chatbot Router</text>
+
+      <rect x="195" y="286" width="180" height="56" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+      <text x="285" y="309" text-anchor="middle" font-size="10" font-weight="700" fill="#0f766e">5.0</text>
+      <text x="285" y="326" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">Résumé Export &amp; Print View</text>
+
+      <!-- Process 3.0 Hashing -->
+      <rect x="445" y="108" width="155" height="56" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+      <text x="522" y="130" text-anchor="middle" font-size="10" font-weight="700" fill="#0284c7">3.0</text>
+      <text x="522" y="147" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">SHA-256 Hash Engine</text>
+
+      <!-- FastAPI Proxy -->
+      <rect x="445" y="198" width="155" height="56" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+      <text x="522" y="220" text-anchor="middle" font-size="10" font-weight="700" fill="#475569">4.1 (Optional)</text>
+      <text x="522" y="237" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">FastAPI /api/chat</text>
+
+      <!-- Stores & External -->
+      <rect x="670" y="26" width="168" height="48" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+      <text x="754" y="47" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">D1: localStorage</text>
+      <text x="754" y="62" text-anchor="middle" font-size="9.5" fill="#475569">Finance, Quests, Chains</text>
+
+      <rect x="670" y="112" width="168" height="48" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+      <text x="754" y="133" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">D2: Embedded Assets</text>
+      <text x="754" y="148" text-anchor="middle" font-size="9.5" fill="#475569">Mockups &amp; Base64 DOCX</text>
+
+      <rect x="670" y="202" width="168" height="48" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+      <text x="754" y="223" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Gemini / OpenAI API</text>
+      <text x="754" y="238" text-anchor="middle" font-size="9.5" fill="#475569">Server Env Secret Key</text>
+
+      <rect x="670" y="290" width="168" height="48" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+      <text x="754" y="311" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">D3: Local Knowledge Base</text>
+      <text x="754" y="326" text-anchor="middle" font-size="9.5" fill="#475569">Zero-Key Intent Engine</text>
+
+      <!-- Arrows -->
+      <line x1="126" y1="158" x2="192" y2="54" stroke="#0f766e" stroke-width="1.4" marker-end="url(#a2)"/>
+      <line x1="126" y1="173" x2="192" y2="140" stroke="#0f766e" stroke-width="1.4" marker-end="url(#a2)"/>
+      <line x1="126" y1="191" x2="192" y2="228" stroke="#0f766e" stroke-width="1.4" marker-end="url(#a2)"/>
+      <line x1="126" y1="206" x2="192" y2="312" stroke="#0f766e" stroke-width="1.4" marker-end="url(#a2)"/>
+
+      <line x1="375" y1="136" x2="442" y2="136" stroke="#0f766e" stroke-width="1.4" marker-end="url(#a2)" marker-start="url(#a2)"/>
+      <line x1="375" y1="120" x2="668" y2="52" stroke="#0f766e" stroke-width="1.2" marker-end="url(#a2)" marker-start="url(#a2)"/>
+      <line x1="375" y1="162" x2="668" y2="138" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a2)"/>
+
+      <line x1="375" y1="226" x2="442" y2="226" stroke="#0f766e" stroke-width="1.4" marker-end="url(#a2)" marker-start="url(#a2)"/>
+      <line x1="600" y1="226" x2="668" y2="226" stroke="#0f766e" stroke-width="1.4" marker-end="url(#a2)" marker-start="url(#a2)"/>
+      <line x1="375" y1="248" x2="668" y2="306" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a2)"/>
+
+      <line x1="375" y1="306" x2="668" y2="152" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a2)"/>
+    </svg>
+    <div class="diagram-cap">Figure 2: Level 1 DFD — Core Subsystems, Cryptographic Module, Hybrid AI Fallback &amp; Data Stores</div>
+  </div>
+
+  <h2><span>05</span> Cyber Security Measures</h2>
+  <ul>
+    <li><strong>Cross-Site Scripting (XSS) Protection:</strong> All dynamic user text (chat prompts, finance notes, quest titles, symptom queries) is sanitized using an explicit HTML escaper (<code>escapeHtml()</code>) or inserted via <code>textContent</code> rather than raw <code>innerHTML</code>.</li>
+    <li><strong>Zero Exposed API Secrets:</strong> LLM credentials (<code>GEMINI_API_KEY</code>, <code>OPENAI_API_KEY</code>) are read solely inside <code>server.py</code> from Render environment variables and never embedded in client JavaScript.</li>
+    <li><strong>Strict Input Validation:</strong> FastAPI validates chat payloads via Pydantic (<code>role</code> regex <code>^(user|assistant|bot)$</code>, <code>message</code> length 1–1500 chars); client-side forms validate numeric ranges and non-empty strings.</li>
+    <li><strong>CORS &amp; Link Hardening:</strong> Backend explicitly allows only <code>GET</code>, <code>POST</code>, and <code>OPTIONS</code> with <code>allow_credentials=False</code>. Every external link carries <code>rel="noopener noreferrer"</code> to block reverse tabnabbing.</li>
+    <li><strong>Tamper-Evident Cryptographic Chaining:</strong> VeriSetu and KavyaCoin compute SHA-256 digests linking each entry to <code>prevHash</code>, demonstrating blockchain integrity verification.</li>
+    <li><strong>Hybrid Privacy Design (On-Chain vs. Off-Chain):</strong> VeriSetu enforces the architectural rule that only metadata hashes and consent events belong on-chain while sensitive medical files remain encrypted off-chain.</li>
+    <li><strong>Safe Error Handling:</strong> Upstream API failures or timeouts never expose stack traces; the frontend seamlessly falls back to the local <code>kavya_agent</code> engine.</li>
+    <li><strong>Recommended Production Headers:</strong> When fronted by Nginx, Cloudflare, or custom middleware, enable <code>Content-Security-Policy</code>, <code>X-Content-Type-Options: nosniff</code>, <code>Referrer-Policy: strict-origin-when-cross-origin</code>, HSTS, and per-IP rate limiting on <code>/api/chat</code>.</li>
+  </ul>
+
+  <h2><span>06</span> Deployment &amp; Maintenance Details</h2>
+  <h3>6.1 Option A — HTML-Only Static Deployment (Zero Backend)</h3>
+  <ol>
+    <li>Upload <code>index.html</code> (and optionally <code>Kavya_Bathla_Resume.docx</code>) to <strong>GitHub Pages</strong>, <strong>Netlify</strong>, or <strong>Render Static Site</strong>.</li>
+    <li>All 7 live project demos, hover mockup previews, embedded DOCX résumé download fallback, and local AI chatbot function immediately with zero configuration.</li>
+  </ol>
+
+  <h3>6.2 Option B — Render Web Service (with Optional Live LLM)</h3>
+  <pre>Build Command: pip install -r requirements.txt
+Start Command: uvicorn server:app --host 0.0.0.0 --port $PORT
+Env Variable : GEMINI_API_KEY=&lt;your-key&gt;   # or OPENAI_API_KEY
+Health Check : GET /api/health</pre>
+  <p>The repository ships with a declarative <code>render.yaml</code> Blueprint so Render can provision and deploy automatically from GitHub.</p>
+
+  <h3>6.3 Maintenance, Monitoring &amp; Recovery</h3>
+  <table>
+    <thead><tr><th>Practice</th><th>Implementation</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Dependency Pinning</strong></td><td>Exact package versions pinned in <code>requirements.txt</code>; audit quarterly using <code>pip list --outdated</code> and GitHub Dependabot.</td></tr>
+      <tr><td><strong>Health &amp; Uptime</strong></td><td>Monitor <code>GET /api/health</code> confirming <code>status: "ok"</code> and whether live LLM mode is configured.</td></tr>
+      <tr><td><strong>Zero-Downtime Rollback</strong></td><td>Tag releases in Git (<code>v2.0.0</code>, etc.); roll back cleanly from the Render Deploys dashboard if regressions occur.</td></tr>
+      <tr><td><strong>Content Maintainability</strong></td><td>Projects, hover previews, and chatbot responses are centralized in structured JavaScript arrays for fast single-edit updates.</td></tr>
+      <tr><td><strong>Performance &amp; Accessibility</strong></td><td>Honors <code>prefers-reduced-motion</code>, exposes a manual motion toggle via <code>Ctrl+K</code>, and lazily initializes modal apps only when opened.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout"><strong>Submission Package Contents:</strong> <code>index.html</code> (self-contained portfolio), <code>Kavya_Bathla_Resume.docx</code>, <code>LAB_DOCUMENT.html</code> &amp; <code>LAB_DOCUMENT.md</code>, <code>server.py</code>, <code>requirements.txt</code>, <code>render.yaml</code>, and <code>README.md</code>.</div>
+
+  <footer>
+    <span>Kavya Bathla · MCA (CHRIST University, Delhi NCR)</span>
+    <span>Lab Document · December 2026</span>
+  </footer>
+</div>
+</body>
+</html>
